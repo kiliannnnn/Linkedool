@@ -6,12 +6,12 @@ AI-powered LinkedIn profile auditor with real-time streaming feedback.
 
 ### Install
 ```bash
-npm install
+bun install
 ```
 
 ### Web UI (Recommended)
 ```bash
-npm run serve
+bun run serve
 ```
 Open http://localhost:3000 in your browser.
 
