@@ -22,8 +22,8 @@ Open http://localhost:3000 in your browser.
 
 ### CLI
 ```bash
-npm start
-# or after npm link:
+bun run start
+# or after bun link (the linkedool bin runs on Node):
 linkedool
 ```
 
