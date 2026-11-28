@@ -44,7 +44,7 @@ export function extractTextFromHtml(html) {
   return text.replace(/\s+/g, ' ').trim();
 }
 
-async function fetchHtmlFromUrl(url, cookieHeader) {
+export async function fetchHtmlFromUrl(url, cookieHeader) {
   const headers = cookieHeader ? { cookie: cookieHeader } : undefined;
   const res = await fetch(url, { headers });
   if (!res.ok) {
